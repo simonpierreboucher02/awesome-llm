@@ -543,6 +543,7 @@
 | **[LiteLLM](https://github.com/BerriAI/litellm)** | ![Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=flat-square) | Single interface for 100+ LLM providers |
 | **[PortKey](https://portkey.ai)** | — | AI gateway with fallbacks, caching, load balancing |
 | **[OpenRouter](https://openrouter.ai)** | — | Unified API for 200+ models with routing |
+| **[MixAI](https://imixai.xyz)** | — | Hosted API for GPT, Claude and Gemini models |
 | **[Martian](https://withmartian.com)** | — | Intelligent LLM routing by task |
 
 ---
